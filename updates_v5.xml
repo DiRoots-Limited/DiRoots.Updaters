@@ -37,6 +37,9 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.One.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.One.Releases/master/Localization/README.pt-PT.md
+  </DescriptionURL>
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.One.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
@@ -92,6 +95,9 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.ProSheets.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.ProSheets.Releases/master/Localization/README.pt-PT.md
+  </DescriptionURL>
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.ProSheets.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
@@ -146,6 +152,9 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiStem.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiStem.Releases/master/Localization/README.pt-PT.md
+  </DescriptionURL>     
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiStem.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
@@ -200,6 +209,9 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.IDS4Revit.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.IDS4Revit.Releases/master/Localization/README.pt-PT.md
+  </DescriptionURL> 
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.IDS4Revit.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
@@ -254,6 +266,9 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Design.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Design.Releases/master/Localization/README.pt-PT.md
+  </DescriptionURL> 
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Design.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
@@ -308,7 +323,10 @@
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Manage.Releases/master/Localization/README.pl-PL.md
   </DescriptionURL>
-  <DescriptionURL culture="pt-BR">
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Manage.Releases/master/Localization/README.pt-PT.md
+   </DescriptionURL>
+   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.DiCivil.Manage.Releases/master/Localization/README.pt-BR.md
   </DescriptionURL>
   <DescriptionURL culture="ru-RU">
@@ -361,6 +379,9 @@
   </DescriptionURL>
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.Stellar.Releases/master/Localization/README.pl-PL.md
+  </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.Stellar.Releases/master/Localization/README.pt-PT.md
   </DescriptionURL>
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRoots.Stellar.Releases/master/Localization/README.pt-BR.md
@@ -415,6 +436,9 @@
   </DescriptionURL>
   <DescriptionURL culture="pl-PL">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRootsOne.AutoCAD.Releases/master/Localization/README.pl-PL.md
+  </DescriptionURL>
+  <DescriptionURL culture="pt-PT">
+    https://raw.githubusercontent.com/DiRoots-Limited/DiRootsOne.AutoCAD.Releases/master/Localization/README.pt-PT.md
   </DescriptionURL>
   <DescriptionURL culture="pt-BR">
     https://raw.githubusercontent.com/DiRoots-Limited/DiRootsOne.AutoCAD.Releases/master/Localization/README.pt-BR.md
